@@ -4,7 +4,7 @@ Endpoint for the Event Driven Programming task "Build a basic alerting system".
 Student dashboards (built with base44) send a POST with an emergency event name; the
 app stores it and shows all alerts on a live board.
 
-Live: https://edp-alerts.codewithpeter.com
+Live: https://edp-alerts.atabuilderslab.pl
 
 ## API
 
@@ -20,13 +20,13 @@ Live: https://edp-alerts.codewithpeter.com
 - CORS is open (`*`), so it can be called from any browser app.
 
 ```bash
-curl -X POST https://edp-alerts.codewithpeter.com/alerts \
+curl -X POST https://edp-alerts.atabuilderslab.pl/alerts \
   -H 'Content-Type: application/json' \
   -d '{"event": "fire", "student": "Jan Kowalski 12345"}'
 ```
 
 ```js
-fetch("https://edp-alerts.codewithpeter.com/alerts", {
+fetch("https://edp-alerts.atabuilderslab.pl/alerts", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({ event: "flood", student: "Jan Kowalski 12345" }),
